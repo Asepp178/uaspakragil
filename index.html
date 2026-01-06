@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio | UAS Pemrograman Web 1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header">
+  <h1>Portofolio Pribadi</h1>
+  <p>UAS Pemrograman Web 1</p>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#profile">Profile</a>
+    <a href="#project">Project</a>
+    <a href="#media">Media</a>
+    <a href="#info">Informasi</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section id="home" class="section">
+  <h2>Home</h2>
+  <p>Selamat datang di website portofolio saya. Website ini dibuat untuk memenuhi UAS Pemrograman Web 1.</p>
+</section>
+
+<section id="profile" class="section card">
+  <h2>Profile</h2>
+  <p><b>Nama:</b> M.Agung Gumelar<br><b>NIM:</b> Isi NIM<br><b>Kelas:</b> 01SIFP012</p>
+  <h3>Keahlian</h3>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+  <h3>Pendidikan</h3>
+  <p>S1 Sistem Informasi - Universitas Pamulang</p>
+</section>
+
+<section id="project" class="section">
+  <h2>Karya & Project</h2>
+  <div class="grid">
+    <div class="card">Website Profil</div>
+    <div class="card">Landing Page</div>
+    <div class="card">Portfolio</div>
+  </div>
+</section>
+
+<section id="media" class="section">
+  <h2>Media</h2>
+
+  <div class="media-grid">
+
+    <!-- VIDEO -->
+    <div class="media-card">
+      <h3>🎥 Video</h3>
+      <video controls>
+        <source src="c:\Users\Hp\Downloads\Naykilla, Tenxi & Jemsii - Kasih Aba-Aba (Official Music Video).mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <!-- AUDIO -->
+    <div class="media-card">
+      <h3>🎧 Audio</h3>
+      <audio controls>
+        <source src="c:\Users\Hp\Downloads\Naykilla Tenxi & Jemsii - Kasih Aba-Aba Sexy Drill x Jersey Club Vir G Remix.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <!-- FOTO -->
+    <div class="media-card">
+      <h3>📸 Galeri Foto</h3>
+      <div class="photo-grid">
+        <img src="c:\Users\Hp\Downloads\WhatsApp Image 2025-10-23 at 15.24.31.jpeg" alt="Foto 1">
+        <img src="c:\Users\Hp\Downloads\WhatsApp Image 2025-10-23 at 15.24.31.jpeg" alt="Foto 2">
+        <img src="c:\Users\Hp\Downloads\WhatsApp Image 2025-10-23 at 15.24.31.jpeg" alt="Foto 3">
+      </div>
+    </div>
+
+    <!-- PDF -->
+    <div class="media-card">
+      <h3>📄 Dokumen PDF</h3>
+      <div class="pdf-box">
+        <p>Portofolio / Laporan</p>
+        <a href="C:/Users/Hp/Documents/TUGAS%20KULIAH/OneDrive/Documents/UAS_Pemrograman%20WEB%201_Ragil%20Nur%20Iman.pdf" target="_blank">Download Dokumen" target="_blank">Lihat Dokumen</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="info" class="section card">
+  <h2>Informasi</h2>
+  <table>
+    <tr><th>Paket</th><th>Harga</th></tr>
+    <tr><td>Basic</td><td>Rp500.000</td></tr>
+    <tr><td>Pro</td><td>Rp1.000.000</td></tr>
+  </table>
+</section>
+
+<section id="kontak" class="section card">
+  <h2>Kontak</h2>
+  <form id="contactForm">
+    <input type="text" placeholder="Nama Lengkap" required />
+    <input type="email" placeholder="Email" required />
+    <textarea placeholder="Pesan" required></textarea>
+    <button type="submit">Kirim</button>
+  </form>
+  <iframe src="https://www.google.com/maps?q=universitas%20pamulang&output=embed"></iframe>
+</section>
+
+<div class="card map-card">
+  <div class="map-grid">
+    
+    <!-- MAP -->
+    <div class="map-box">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.330303607081!2d106.6899343!3d-6.3436481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e4205dd6d9f0a45%3A0xbdb2c2c98a8a14d1!2sUniversitas%20Pamulang!5e0!3m2!1sid!2sid!4v1700000000000"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+    <!-- INFO -->
+    <div class="map-info">
+      <h3>Lokasi Saya</h3>
+      <p>
+        Universitas Pamulang<br>
+        Tangerang Selatan<br>
+        Banten, Indonesia
+      </p>
+
+      <ul>
+        <li>📍 Lokasi strategis</li>
+        <li>🕒 Jam kerja: 09.00 – 17.00</li>
+        <li>📞 Kontak aktif</li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+
+<footer class="footer">
+  <p>&copy; 2026 Portofolio UAS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
